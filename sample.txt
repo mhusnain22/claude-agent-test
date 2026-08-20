@@ -1,0 +1,5 @@
+Hello from GitHub workflow test
+
+Timestamp : 2026-08-20T16:55:19.819311+00:00
+Branch    : test/github-workflow-20260820-165519
+Purpose   : Verify GitHub API integration (no Claude/Anthropic)
